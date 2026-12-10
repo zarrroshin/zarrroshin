@@ -1,95 +1,57 @@
-<div align="center">
+# Zahra Roshani
 
-# Hi, I'm Zahra Roshani 👋
+**Backend & AI Engineer** — Python · Django · FastAPI · Voice AI
 
-### Software Engineer • Backend-focused (Python / Django) • Final-year CS student @ Shahid Beheshti University
+I'm a backend engineer with 2 years of experience, remote and on-site. At Separs I build the backends of two live education products and a Persian AI voice agent for phone support. I'm a final-year Computer Science student at Shahid Beheshti University.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=1F4E5F&center=true&vCenter=true&width=600&lines=Building+clean%2C+scalable+backend+systems;Python+%7C+Django+%7C+PostgreSQL+%7C+Redis;Turning+complex+business+logic+into+reliable+code;Open+to+Backend+%2F+Software+Engineer+roles" alt="Typing SVG" />
+## Now
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zahraroshani/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:zahraroshani973@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/zarrroshin)
+- **Separstel** — a Persian AI phone agent for business support lines (demo stage). A call arrives over SIP, a LiveKit agent runs speech-to-text → LLM → text-to-speech, and each call loads its agent's persona from the platform, so one worker serves many businesses.
+- **Bavarland** and **yaadme** — backends for two education products with real users.
 
-</div>
+## Featured work
 
----
+**Separstel — AI voice agent** · Separs · private  
+Designed and built the agent from scratch: v1 on Asterisk ARI/RTP with swappable STT/LLM/TTS interfaces, v2 on LiveKit + SIP with per-call configuration. Chose providers by benchmarking Persian accuracy and time to first audio, and kept a decision log of every choice.  
+*Python, LiveKit, SIP, Asterisk ARI, Deepgram, OpenRouter, ElevenLabs, Gemini TTS, Docker, Redis*
 
-### 🚀 About Me
+**[Bavarland](https://bavarland.com)** — study platform for students · Separs  
+Built the whole backend: study camps, academy, planning, exams, expert and consultant roles, OTP login, and BigBlueButton for online camp sessions. Live with real users.  
+*Django, PostgreSQL, Docker*
 
-- 🎓 Final-year **Computer Engineering** student at **Shahid Beheshti University**
-- 💼 1+ year of hands-on experience building backend systems with **Python & Django** across fintech/insurance, data pipelines, and network security domains
-- 🧠 Strong foundation in **Data Structures & Algorithms, OOP, SOLID, and scalable System Design**
-- 🔭 Currently building a **full-stack industrial intrusion detection system (IDS)** for OT/SCADA networks
-- 🌱 Always sharpening my backend architecture and system design skills
-- 💬 Ask me about Django, REST APIs, real-time pipelines (WebSocket/Redis), or web scraping at scale
-- 📫 Reach me at **zahraroshani973@gmail.com**
+**[yaadme](http://app.yaadme.ir)** — gamified learning for students and parents · Separs  
+Built the whole backend: quizzes, parent-defined missions, a coin and diamond economy, a shop with orders and stock, referrals, and bulk question import from Excel. Live with real users.  
+*Django, PostgreSQL, Docker*
 
----
+**Industrial intrusion detection system** · university–industry project · private  
+Real-time attack detection for power-grid OT/SCADA networks: PCAP flow engine with 60+ statistical features, deep packet inspection for Modbus, DNP3 and IEC 60870-5, JWT + RBAC, and a UDP → Redis → WebSocket pipeline to a live dashboard.  
+*Django REST Framework, PostgreSQL, Redis, Scapy, Next.js*
 
-### 🛠️ Tech Stack
+**Cover Techs** — cyber-insurance startup · backend developer  
+Turned insurance business rules (premium calculation, coverage rules, pricing) into Django models and services, and built REST APIs for policy and customer management.  
+*Django, Django REST Framework, PostgreSQL*
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Smart Pricing crawler service** · Parsian · remote, part-time, 2025  
+FastAPI service that returns structured restaurant menus, with a layered design and a four-step fallback (internal API → embedded JSON → HTML → Playwright) so it keeps working when a page changes.  
+*FastAPI, Pydantic, Playwright, Docker*
 
-**Backend**
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+**Active learning for an MLOps platform** · SBU VisionLab  
+Images the model labels below a confidence threshold go to an expert to double-check, run as a Kubeflow-style pipeline job on Kubernetes.  
+*Python, Kubernetes*
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+Most of my work lives in private company repositories. I'm happy to walk through the architecture in an interview.
 
-**Databases & Messaging**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+## Tech stack
 
-**Tools & DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+- **Languages:** Python, TypeScript, JavaScript, SQL, Go
+- **Backend:** Django, Django REST Framework, FastAPI, Celery, REST, gRPC
+- **Data and messaging:** PostgreSQL, Redis, Kafka, RabbitMQ
+- **AI / LLM:** RAG, function calling, LangChain, LangGraph, LlamaIndex, pgvector, Qdrant, vLLM, Hugging Face Transformers, PyTorch, Ragas, Langfuse
+- **Voice AI:** LiveKit, SIP/RTP, Asterisk ARI, Deepgram, Whisper, ElevenLabs, Gemini TTS, VAD
+- **MLOps and infrastructure:** Docker, Kubernetes, Kubeflow, MLflow, GitHub Actions, Nginx, Linux, Prometheus, Grafana, OpenTelemetry
 
----
+## Contact
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=zarrroshin&hide_border=true&ring=1F4E5F&fire=1F4E5F&currStreakLabel=1F4E5F)](https://git.io/streak-stats)
-
-
-</div>
-
----
-
-### 🔭 Featured Projects
-
-#### 🛡️ Industrial Intrusion Detection System (IDS)
-*Full-stack — Django REST Framework, PostgreSQL, Redis, Next.js, WebSocket* • University–industry collaboration
-A real-time attack detection system for power-grid OT/SCADA networks. Built the backend architecture, a PCAP-based network flow engine (Scapy, 60+ statistical features), a Deep Packet Inspection layer for Modbus/DNP3/IEC 60870-5 protocols, a JWT + RBAC auth system, an end-to-end real-time pipeline (UDP → Redis queue → WebSocket), and a monitoring dashboard with a bilingual (Farsi/English) PDF reporting system.
-`Django` `DRF` `PostgreSQL` `Redis` `Next.js` `React` `TypeScript` `WebSocket` `Scapy` *(private repository)*
-
-#### 🔐 Cover Techs — Cyber Insurance Platform
-*Backend Developer* • [cover-techs.com](https://cover-techs.com/)
-Designed and implemented backend services translating complex cyber-insurance business logic (premium calculation, coverage rules, pricing) into maintainable Django models and services, plus REST APIs for policy and customer management.
-`Django` `Django REST Framework` `PostgreSQL` *(private repository)*
-
-#### 🕷️ Smart Pricing Crawler Service
-*Backend Developer* @ Parsian
-Built an async FastAPI crawler service for a smart-pricing project, optimized for throughput and stability at scale (rate limiting, retries, horizontal scalability), with OpenAPI-documented endpoints.
-`FastAPI` `Python` `Async` `OpenAPI` *(private repository)*
-
-> 📌 Most of my professional work lives in private company repositories. Happy to walk through the architecture and code in an interview — feel free to reach out!
-
----
-
-<div align="center">
-
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/zahraroshani/) · [Email](mailto:zahraroshani973@gmail.com)
-
-</div>
+- Email: zahraroshani973@gmail.com
+- LinkedIn: [linkedin.com/in/zahraroshani](https://www.linkedin.com/in/zahraroshani/)
+- Open to AI engineering and backend roles, full-time or contract, remote or on-site.
