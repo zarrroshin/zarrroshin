@@ -2,12 +2,8 @@
 
 **Backend & AI Engineer** — Python · Django · FastAPI · Voice AI
 
-I'm a backend engineer with 2 years of experience, remote and on-site. At Separs I build the backends of two live education products and a Persian AI voice agent for phone support. I'm a final-year Computer Science student at Shahid Beheshti University.
+I'm a backend engineer with 2 years of experience, remote and on-site. I build the backends of two live education products and a Persian AI voice agent for phone support. I'm a final-year Computer Science student at Shahid Beheshti University.
 
-## Now
-
-- **Separstel** — a Persian AI phone agent for business support lines (demo stage). A call arrives over SIP, a LiveKit agent runs speech-to-text → LLM → text-to-speech, and each call loads its agent's persona from the platform, so one worker serves many businesses.
-- **Bavarland** and **yaadme** — backends for two education products with real users.
 
 ## Featured work
 
